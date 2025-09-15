@@ -1,0 +1,787 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\memme\\source\\repos\\StartupMarketApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7225A09C-BE09-4661-8083-308614825E72}|StartupMarketApp\\StartupMarketApp.csproj|c:\\users\\memme\\source\\repos\\startupmarketapp\\startupmarketapp\\.gitignore||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{7225A09C-BE09-4661-8083-308614825E72}|StartupMarketApp\\StartupMarketApp.csproj|solutionrelative:startupmarketapp\\.gitignore||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7225A09C-BE09-4661-8083-308614825E72}|StartupMarketApp\\StartupMarketApp.csproj|c:\\users\\memme\\source\\repos\\startupmarketapp\\startupmarketapp\\startupmarketapp.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{7225A09C-BE09-4661-8083-308614825E72}|StartupMarketApp\\StartupMarketApp.csproj|solutionrelative:startupmarketapp\\startupmarketapp.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7225A09C-BE09-4661-8083-308614825E72}|StartupMarketApp\\StartupMarketApp.csproj|c:\\users\\memme\\source\\repos\\startupmarketapp\\startupmarketapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7225A09C-BE09-4661-8083-308614825E72}|StartupMarketApp\\StartupMarketApp.csproj|solutionrelative:startupmarketapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7225A09C-BE09-4661-8083-308614825E72}|StartupMarketApp\\StartupMarketApp.csproj|c:\\users\\memme\\source\\repos\\startupmarketapp\\startupmarketapp\\services\\concretes\\radarservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7225A09C-BE09-4661-8083-308614825E72}|StartupMarketApp\\StartupMarketApp.csproj|solutionrelative:startupmarketapp\\services\\concretes\\radarservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7225A09C-BE09-4661-8083-308614825E72}|StartupMarketApp\\StartupMarketApp.csproj|c:\\users\\memme\\source\\repos\\startupmarketapp\\startupmarketapp\\services\\concretes\\profileservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7225A09C-BE09-4661-8083-308614825E72}|StartupMarketApp\\StartupMarketApp.csproj|solutionrelative:startupmarketapp\\services\\concretes\\profileservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7225A09C-BE09-4661-8083-308614825E72}|StartupMarketApp\\StartupMarketApp.csproj|c:\\users\\memme\\source\\repos\\startupmarketapp\\startupmarketapp\\services\\concretes\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7225A09C-BE09-4661-8083-308614825E72}|StartupMarketApp\\StartupMarketApp.csproj|solutionrelative:startupmarketapp\\services\\concretes\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7225A09C-BE09-4661-8083-308614825E72}|StartupMarketApp\\StartupMarketApp.csproj|c:\\users\\memme\\source\\repos\\startupmarketapp\\startupmarketapp\\services\\concretes\\socialmediaservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7225A09C-BE09-4661-8083-308614825E72}|StartupMarketApp\\StartupMarketApp.csproj|solutionrelative:startupmarketapp\\services\\concretes\\socialmediaservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7225A09C-BE09-4661-8083-308614825E72}|StartupMarketApp\\StartupMarketApp.csproj|c:\\users\\memme\\source\\repos\\startupmarketapp\\startupmarketapp\\services\\concretes\\tokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7225A09C-BE09-4661-8083-308614825E72}|StartupMarketApp\\StartupMarketApp.csproj|solutionrelative:startupmarketapp\\services\\concretes\\tokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7225A09C-BE09-4661-8083-308614825E72}|StartupMarketApp\\StartupMarketApp.csproj|c:\\users\\memme\\source\\repos\\startupmarketapp\\startupmarketapp\\services\\concretes\\startupservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7225A09C-BE09-4661-8083-308614825E72}|StartupMarketApp\\StartupMarketApp.csproj|solutionrelative:startupmarketapp\\services\\concretes\\startupservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7225A09C-BE09-4661-8083-308614825E72}|StartupMarketApp\\StartupMarketApp.csproj|c:\\users\\memme\\source\\repos\\startupmarketapp\\startupmarketapp\\repositories\\abstractions\\icategorystartupphaserepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7225A09C-BE09-4661-8083-308614825E72}|StartupMarketApp\\StartupMarketApp.csproj|solutionrelative:startupmarketapp\\repositories\\abstractions\\icategorystartupphaserepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7225A09C-BE09-4661-8083-308614825E72}|StartupMarketApp\\StartupMarketApp.csproj|c:\\users\\memme\\source\\repos\\startupmarketapp\\startupmarketapp\\models\\responses\\create\\createuserresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7225A09C-BE09-4661-8083-308614825E72}|StartupMarketApp\\StartupMarketApp.csproj|solutionrelative:startupmarketapp\\models\\responses\\create\\createuserresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7225A09C-BE09-4661-8083-308614825E72}|StartupMarketApp\\StartupMarketApp.csproj|c:\\users\\memme\\source\\repos\\startupmarketapp\\startupmarketapp\\models\\responses\\create\\basemodelcreationresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7225A09C-BE09-4661-8083-308614825E72}|StartupMarketApp\\StartupMarketApp.csproj|solutionrelative:startupmarketapp\\models\\responses\\create\\basemodelcreationresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7225A09C-BE09-4661-8083-308614825E72}|StartupMarketApp\\StartupMarketApp.csproj|c:\\users\\memme\\source\\repos\\startupmarketapp\\startupmarketapp\\repositories\\abstractions\\iradarrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7225A09C-BE09-4661-8083-308614825E72}|StartupMarketApp\\StartupMarketApp.csproj|solutionrelative:startupmarketapp\\repositories\\abstractions\\iradarrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7225A09C-BE09-4661-8083-308614825E72}|StartupMarketApp\\StartupMarketApp.csproj|c:\\users\\memme\\source\\repos\\startupmarketapp\\startupmarketapp\\repositories\\concretes\\repository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7225A09C-BE09-4661-8083-308614825E72}|StartupMarketApp\\StartupMarketApp.csproj|solutionrelative:startupmarketapp\\repositories\\concretes\\repository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7225A09C-BE09-4661-8083-308614825E72}|StartupMarketApp\\StartupMarketApp.csproj|c:\\users\\memme\\source\\repos\\startupmarketapp\\startupmarketapp\\repositories\\abstractions\\irepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7225A09C-BE09-4661-8083-308614825E72}|StartupMarketApp\\StartupMarketApp.csproj|solutionrelative:startupmarketapp\\repositories\\abstractions\\irepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7225A09C-BE09-4661-8083-308614825E72}|StartupMarketApp\\StartupMarketApp.csproj|c:\\users\\memme\\source\\repos\\startupmarketapp\\startupmarketapp\\configurations\\appconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7225A09C-BE09-4661-8083-308614825E72}|StartupMarketApp\\StartupMarketApp.csproj|solutionrelative:startupmarketapp\\configurations\\appconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7225A09C-BE09-4661-8083-308614825E72}|StartupMarketApp\\StartupMarketApp.csproj|c:\\users\\memme\\source\\repos\\startupmarketapp\\startupmarketapp\\di.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7225A09C-BE09-4661-8083-308614825E72}|StartupMarketApp\\StartupMarketApp.csproj|solutionrelative:startupmarketapp\\di.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7225A09C-BE09-4661-8083-308614825E72}|StartupMarketApp\\StartupMarketApp.csproj|c:\\users\\memme\\source\\repos\\startupmarketapp\\startupmarketapp\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{7225A09C-BE09-4661-8083-308614825E72}|StartupMarketApp\\StartupMarketApp.csproj|solutionrelative:startupmarketapp\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7225A09C-BE09-4661-8083-308614825E72}|StartupMarketApp\\StartupMarketApp.csproj|c:\\users\\memme\\source\\repos\\startupmarketapp\\startupmarketapp\\data\\startupmarketappdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7225A09C-BE09-4661-8083-308614825E72}|StartupMarketApp\\StartupMarketApp.csproj|solutionrelative:startupmarketapp\\data\\startupmarketappdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7225A09C-BE09-4661-8083-308614825E72}|StartupMarketApp\\StartupMarketApp.csproj|c:\\users\\memme\\source\\repos\\startupmarketapp\\startupmarketapp\\repositories\\concretes\\categorystartupemployeecountrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7225A09C-BE09-4661-8083-308614825E72}|StartupMarketApp\\StartupMarketApp.csproj|solutionrelative:startupmarketapp\\repositories\\concretes\\categorystartupemployeecountrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7225A09C-BE09-4661-8083-308614825E72}|StartupMarketApp\\StartupMarketApp.csproj|c:\\users\\memme\\source\\repos\\startupmarketapp\\startupmarketapp\\models\\requests\\startup\\createstartuprequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7225A09C-BE09-4661-8083-308614825E72}|StartupMarketApp\\StartupMarketApp.csproj|solutionrelative:startupmarketapp\\models\\requests\\startup\\createstartuprequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7225A09C-BE09-4661-8083-308614825E72}|StartupMarketApp\\StartupMarketApp.csproj|c:\\users\\memme\\source\\repos\\startupmarketapp\\startupmarketapp\\data\\entities\\startup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7225A09C-BE09-4661-8083-308614825E72}|StartupMarketApp\\StartupMarketApp.csproj|solutionrelative:startupmarketapp\\data\\entities\\startup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7225A09C-BE09-4661-8083-308614825E72}|StartupMarketApp\\StartupMarketApp.csproj|c:\\users\\memme\\source\\repos\\startupmarketapp\\startupmarketapp\\services\\abstractions\\istartupservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7225A09C-BE09-4661-8083-308614825E72}|StartupMarketApp\\StartupMarketApp.csproj|solutionrelative:startupmarketapp\\services\\abstractions\\istartupservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7225A09C-BE09-4661-8083-308614825E72}|StartupMarketApp\\StartupMarketApp.csproj|c:\\users\\memme\\source\\repos\\startupmarketapp\\startupmarketapp\\controllers\\startupcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7225A09C-BE09-4661-8083-308614825E72}|StartupMarketApp\\StartupMarketApp.csproj|solutionrelative:startupmarketapp\\controllers\\startupcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7225A09C-BE09-4661-8083-308614825E72}|StartupMarketApp\\StartupMarketApp.csproj|c:\\users\\memme\\source\\repos\\startupmarketapp\\startupmarketapp\\models\\requests\\startup\\updatestartuprequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7225A09C-BE09-4661-8083-308614825E72}|StartupMarketApp\\StartupMarketApp.csproj|solutionrelative:startupmarketapp\\models\\requests\\startup\\updatestartuprequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7225A09C-BE09-4661-8083-308614825E72}|StartupMarketApp\\StartupMarketApp.csproj|c:\\users\\memme\\source\\repos\\startupmarketapp\\startupmarketapp\\dtos\\categorystartupphasedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7225A09C-BE09-4661-8083-308614825E72}|StartupMarketApp\\StartupMarketApp.csproj|solutionrelative:startupmarketapp\\dtos\\categorystartupphasedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7225A09C-BE09-4661-8083-308614825E72}|StartupMarketApp\\StartupMarketApp.csproj|c:\\users\\memme\\source\\repos\\startupmarketapp\\startupmarketapp\\dtos\\categorystartupemployeecountdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7225A09C-BE09-4661-8083-308614825E72}|StartupMarketApp\\StartupMarketApp.csproj|solutionrelative:startupmarketapp\\dtos\\categorystartupemployeecountdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7225A09C-BE09-4661-8083-308614825E72}|StartupMarketApp\\StartupMarketApp.csproj|c:\\users\\memme\\source\\repos\\startupmarketapp\\startupmarketapp\\data\\entities\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7225A09C-BE09-4661-8083-308614825E72}|StartupMarketApp\\StartupMarketApp.csproj|solutionrelative:startupmarketapp\\data\\entities\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7225A09C-BE09-4661-8083-308614825E72}|StartupMarketApp\\StartupMarketApp.csproj|c:\\users\\memme\\source\\repos\\startupmarketapp\\startupmarketapp\\data\\entities\\investor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7225A09C-BE09-4661-8083-308614825E72}|StartupMarketApp\\StartupMarketApp.csproj|solutionrelative:startupmarketapp\\data\\entities\\investor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7225A09C-BE09-4661-8083-308614825E72}|StartupMarketApp\\StartupMarketApp.csproj|c:\\users\\memme\\source\\repos\\startupmarketapp\\startupmarketapp\\data\\entities\\entrepreneur.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7225A09C-BE09-4661-8083-308614825E72}|StartupMarketApp\\StartupMarketApp.csproj|solutionrelative:startupmarketapp\\data\\entities\\entrepreneur.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7225A09C-BE09-4661-8083-308614825E72}|StartupMarketApp\\StartupMarketApp.csproj|c:\\users\\memme\\source\\repos\\startupmarketapp\\startupmarketapp\\data\\entities\\admin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7225A09C-BE09-4661-8083-308614825E72}|StartupMarketApp\\StartupMarketApp.csproj|solutionrelative:startupmarketapp\\data\\entities\\admin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7225A09C-BE09-4661-8083-308614825E72}|StartupMarketApp\\StartupMarketApp.csproj|c:\\users\\memme\\source\\repos\\startupmarketapp\\startupmarketapp\\models\\requests\\user\\createuserrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7225A09C-BE09-4661-8083-308614825E72}|StartupMarketApp\\StartupMarketApp.csproj|solutionrelative:startupmarketapp\\models\\requests\\user\\createuserrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7225A09C-BE09-4661-8083-308614825E72}|StartupMarketApp\\StartupMarketApp.csproj|c:\\users\\memme\\source\\repos\\startupmarketapp\\startupmarketapp\\models\\requests\\token\\refreshtokenrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7225A09C-BE09-4661-8083-308614825E72}|StartupMarketApp\\StartupMarketApp.csproj|solutionrelative:startupmarketapp\\models\\requests\\token\\refreshtokenrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7225A09C-BE09-4661-8083-308614825E72}|StartupMarketApp\\StartupMarketApp.csproj|c:\\users\\memme\\source\\repos\\startupmarketapp\\startupmarketapp\\services\\abstractions\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7225A09C-BE09-4661-8083-308614825E72}|StartupMarketApp\\StartupMarketApp.csproj|solutionrelative:startupmarketapp\\services\\abstractions\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7225A09C-BE09-4661-8083-308614825E72}|StartupMarketApp\\StartupMarketApp.csproj|c:\\users\\memme\\source\\repos\\startupmarketapp\\startupmarketapp\\services\\concretes\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7225A09C-BE09-4661-8083-308614825E72}|StartupMarketApp\\StartupMarketApp.csproj|solutionrelative:startupmarketapp\\services\\concretes\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7225A09C-BE09-4661-8083-308614825E72}|StartupMarketApp\\StartupMarketApp.csproj|c:\\users\\memme\\source\\repos\\startupmarketapp\\startupmarketapp\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7225A09C-BE09-4661-8083-308614825E72}|StartupMarketApp\\StartupMarketApp.csproj|solutionrelative:startupmarketapp\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\memme\\OneDrive\\Masa\u00FCst\u00FC\\KlinikaBackend__3\\VuqarDoctorBackend\\Models\\Entities\\Patient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7225A09C-BE09-4661-8083-308614825E72}|StartupMarketApp\\StartupMarketApp.csproj|c:\\users\\memme\\source\\repos\\startupmarketapp\\startupmarketapp\\controllers\\portfoliocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7225A09C-BE09-4661-8083-308614825E72}|StartupMarketApp\\StartupMarketApp.csproj|solutionrelative:startupmarketapp\\controllers\\portfoliocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7225A09C-BE09-4661-8083-308614825E72}|StartupMarketApp\\StartupMarketApp.csproj|c:\\users\\memme\\source\\repos\\startupmarketapp\\startupmarketapp\\controllers\\profilecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7225A09C-BE09-4661-8083-308614825E72}|StartupMarketApp\\StartupMarketApp.csproj|solutionrelative:startupmarketapp\\controllers\\profilecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7225A09C-BE09-4661-8083-308614825E72}|StartupMarketApp\\StartupMarketApp.csproj|c:\\users\\memme\\source\\repos\\startupmarketapp\\startupmarketapp\\services\\abstractions\\iportfolioservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7225A09C-BE09-4661-8083-308614825E72}|StartupMarketApp\\StartupMarketApp.csproj|solutionrelative:startupmarketapp\\services\\abstractions\\iportfolioservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7225A09C-BE09-4661-8083-308614825E72}|StartupMarketApp\\StartupMarketApp.csproj|c:\\users\\memme\\source\\repos\\startupmarketapp\\startupmarketapp\\services\\concretes\\portfolioservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7225A09C-BE09-4661-8083-308614825E72}|StartupMarketApp\\StartupMarketApp.csproj|solutionrelative:startupmarketapp\\services\\concretes\\portfolioservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7225A09C-BE09-4661-8083-308614825E72}|StartupMarketApp\\StartupMarketApp.csproj|c:\\users\\memme\\source\\repos\\startupmarketapp\\startupmarketapp\\models\\responses\\get\\getstartupresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7225A09C-BE09-4661-8083-308614825E72}|StartupMarketApp\\StartupMarketApp.csproj|solutionrelative:startupmarketapp\\models\\responses\\get\\getstartupresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7225A09C-BE09-4661-8083-308614825E72}|StartupMarketApp\\StartupMarketApp.csproj|c:\\users\\memme\\source\\repos\\startupmarketapp\\startupmarketapp\\models\\responses\\get\\getcategorystartupsectorresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7225A09C-BE09-4661-8083-308614825E72}|StartupMarketApp\\StartupMarketApp.csproj|solutionrelative:startupmarketapp\\models\\responses\\get\\getcategorystartupsectorresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7225A09C-BE09-4661-8083-308614825E72}|StartupMarketApp\\StartupMarketApp.csproj|c:\\users\\memme\\source\\repos\\startupmarketapp\\startupmarketapp\\controllers\\radarcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7225A09C-BE09-4661-8083-308614825E72}|StartupMarketApp\\StartupMarketApp.csproj|solutionrelative:startupmarketapp\\controllers\\radarcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7225A09C-BE09-4661-8083-308614825E72}|StartupMarketApp\\StartupMarketApp.csproj|c:\\users\\memme\\source\\repos\\startupmarketapp\\startupmarketapp\\controllers\\companycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7225A09C-BE09-4661-8083-308614825E72}|StartupMarketApp\\StartupMarketApp.csproj|solutionrelative:startupmarketapp\\controllers\\companycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7225A09C-BE09-4661-8083-308614825E72}|StartupMarketApp\\StartupMarketApp.csproj|c:\\users\\memme\\source\\repos\\startupmarketapp\\startupmarketapp\\controllers\\categorystartupemployeecountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7225A09C-BE09-4661-8083-308614825E72}|StartupMarketApp\\StartupMarketApp.csproj|solutionrelative:startupmarketapp\\controllers\\categorystartupemployeecountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{26341fe2-71dd-46fd-bb1b-2e51a92a0d64}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c64b9c2-e352-428e-a56d-0ace190b99a6}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": ".gitignore",
+              "DocumentMoniker": "C:\\Users\\memme\\source\\repos\\StartupMarketApp\\StartupMarketApp\\.gitignore",
+              "RelativeDocumentMoniker": "StartupMarketApp\\.gitignore",
+              "ToolTip": "C:\\Users\\memme\\source\\repos\\StartupMarketApp\\StartupMarketApp\\.gitignore",
+              "RelativeToolTip": "StartupMarketApp\\.gitignore",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAF8SURBVDhPjVNLTgJBEG1lwpoFB3GNK9fieA48hD8iwT/ihwgSDAIHgAGXXsEV18CNzL/LquqZdsYM6kteXqcy3fWqpmpNRBgOhyABBEgpAFVKPIMUcYzUyOU\u002BXM/b2qtU3vkSfRjjZTCAMAw1A2LwzdFoBPP5HNqdzuL27n4juibWI\u002BUshBA1DIkhEx9iEorFotgslQqGYbxxAGFEqt1MxmPWJLbLZdZ\u002Bv89q5PMFPiTR6z2zdaxR0fXA0XTBcVywkb4fwHXjRteecIDNQ7UmExVYAdPcxYaqclN46na5WenMKjtlVnTYwcXlVYaDqImW9beD5N/TeGy32QHXm6hZ03ZgiSQHp2fnWQ4oBmJqWSqwAqZpZjt4aLXAD4J0VqyZsmoubfB8H2r1eoaD6NXZ9HcHO\u002BSA3f4AjifXl8rItOETM8ckB9WTWpYD9RdeZ1PWVWAHWXPQaDb59f/w8LiqHeh1pvGkCaP6qB8yXusoxmuNZ7XmII4O9vGuEF86osuDYRkpYQAAAABJRU5ErkJggg==",
+              "WhenOpened": "2025-09-15T20:28:55.051Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "RadarService.cs",
+              "DocumentMoniker": "C:\\Users\\memme\\source\\repos\\StartupMarketApp\\StartupMarketApp\\Services\\Concretes\\RadarService.cs",
+              "RelativeDocumentMoniker": "StartupMarketApp\\Services\\Concretes\\RadarService.cs",
+              "ToolTip": "C:\\Users\\memme\\source\\repos\\StartupMarketApp\\StartupMarketApp\\Services\\Concretes\\RadarService.cs",
+              "RelativeToolTip": "StartupMarketApp\\Services\\Concretes\\RadarService.cs",
+              "ViewState": "AgIAAFcAAAAAAAAAAAAgwHQAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-24T17:20:14.141Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "TokenService.cs",
+              "DocumentMoniker": "C:\\Users\\memme\\source\\repos\\StartupMarketApp\\StartupMarketApp\\Services\\Concretes\\TokenService.cs",
+              "RelativeDocumentMoniker": "StartupMarketApp\\Services\\Concretes\\TokenService.cs",
+              "ToolTip": "C:\\Users\\memme\\source\\repos\\StartupMarketApp\\StartupMarketApp\\Services\\Concretes\\TokenService.cs",
+              "RelativeToolTip": "StartupMarketApp\\Services\\Concretes\\TokenService.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAACUAAABcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-27T10:47:34.1Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ProfileService.cs",
+              "DocumentMoniker": "C:\\Users\\memme\\source\\repos\\StartupMarketApp\\StartupMarketApp\\Services\\Concretes\\ProfileService.cs",
+              "RelativeDocumentMoniker": "StartupMarketApp\\Services\\Concretes\\ProfileService.cs",
+              "ToolTip": "C:\\Users\\memme\\source\\repos\\StartupMarketApp\\StartupMarketApp\\Services\\Concretes\\ProfileService.cs",
+              "RelativeToolTip": "StartupMarketApp\\Services\\Concretes\\ProfileService.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-27T10:47:18.573Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ICategoryStartupPhaseRepository.cs",
+              "DocumentMoniker": "C:\\Users\\memme\\source\\repos\\StartupMarketApp\\StartupMarketApp\\Repositories\\Abstractions\\ICategoryStartupPhaseRepository.cs",
+              "RelativeDocumentMoniker": "StartupMarketApp\\Repositories\\Abstractions\\ICategoryStartupPhaseRepository.cs",
+              "ToolTip": "C:\\Users\\memme\\source\\repos\\StartupMarketApp\\StartupMarketApp\\Repositories\\Abstractions\\ICategoryStartupPhaseRepository.cs",
+              "RelativeToolTip": "StartupMarketApp\\Repositories\\Abstractions\\ICategoryStartupPhaseRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-26T20:09:06.072Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "IRadarRepository.cs",
+              "DocumentMoniker": "C:\\Users\\memme\\source\\repos\\StartupMarketApp\\StartupMarketApp\\Repositories\\Abstractions\\IRadarRepository.cs",
+              "RelativeDocumentMoniker": "StartupMarketApp\\Repositories\\Abstractions\\IRadarRepository.cs",
+              "ToolTip": "C:\\Users\\memme\\source\\repos\\StartupMarketApp\\StartupMarketApp\\Repositories\\Abstractions\\IRadarRepository.cs",
+              "RelativeToolTip": "StartupMarketApp\\Repositories\\Abstractions\\IRadarRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-26T20:04:15.96Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "AppConfig.cs",
+              "DocumentMoniker": "C:\\Users\\memme\\source\\repos\\StartupMarketApp\\StartupMarketApp\\Configurations\\AppConfig.cs",
+              "RelativeDocumentMoniker": "StartupMarketApp\\Configurations\\AppConfig.cs",
+              "ToolTip": "C:\\Users\\memme\\source\\repos\\StartupMarketApp\\StartupMarketApp\\Configurations\\AppConfig.cs",
+              "RelativeToolTip": "StartupMarketApp\\Configurations\\AppConfig.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-26T19:57:52.864Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Repository.cs",
+              "DocumentMoniker": "C:\\Users\\memme\\source\\repos\\StartupMarketApp\\StartupMarketApp\\Repositories\\Concretes\\Repository.cs",
+              "RelativeDocumentMoniker": "StartupMarketApp\\Repositories\\Concretes\\Repository.cs",
+              "ToolTip": "C:\\Users\\memme\\source\\repos\\StartupMarketApp\\StartupMarketApp\\Repositories\\Concretes\\Repository.cs",
+              "RelativeToolTip": "StartupMarketApp\\Repositories\\Concretes\\Repository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-26T19:40:28.475Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\memme\\source\\repos\\StartupMarketApp\\StartupMarketApp\\Program.cs",
+              "RelativeDocumentMoniker": "StartupMarketApp\\Program.cs",
+              "ToolTip": "C:\\Users\\memme\\source\\repos\\StartupMarketApp\\StartupMarketApp\\Program.cs",
+              "RelativeToolTip": "StartupMarketApp\\Program.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAADwvxsAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-15T08:36:42.78Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "DI.cs",
+              "DocumentMoniker": "C:\\Users\\memme\\source\\repos\\StartupMarketApp\\StartupMarketApp\\DI.cs",
+              "RelativeDocumentMoniker": "StartupMarketApp\\DI.cs",
+              "ToolTip": "C:\\Users\\memme\\source\\repos\\StartupMarketApp\\StartupMarketApp\\DI.cs",
+              "RelativeToolTip": "StartupMarketApp\\DI.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAACkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-17T15:20:08.528Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "StartupMarketApp.csproj",
+              "DocumentMoniker": "C:\\Users\\memme\\source\\repos\\StartupMarketApp\\StartupMarketApp\\StartupMarketApp.csproj",
+              "RelativeDocumentMoniker": "StartupMarketApp\\StartupMarketApp.csproj",
+              "ToolTip": "C:\\Users\\memme\\source\\repos\\StartupMarketApp\\StartupMarketApp\\StartupMarketApp.csproj",
+              "RelativeToolTip": "StartupMarketApp\\StartupMarketApp.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-07-17T15:20:24.842Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "SocialMediaService.cs",
+              "DocumentMoniker": "C:\\Users\\memme\\source\\repos\\StartupMarketApp\\StartupMarketApp\\Services\\Concretes\\SocialMediaService.cs",
+              "RelativeDocumentMoniker": "StartupMarketApp\\Services\\Concretes\\SocialMediaService.cs",
+              "ToolTip": "C:\\Users\\memme\\source\\repos\\StartupMarketApp\\StartupMarketApp\\Services\\Concretes\\SocialMediaService.cs",
+              "RelativeToolTip": "StartupMarketApp\\Services\\Concretes\\SocialMediaService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-20T17:23:05.243Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "UserService.cs",
+              "DocumentMoniker": "C:\\Users\\memme\\source\\repos\\StartupMarketApp\\StartupMarketApp\\Services\\Concretes\\UserService.cs",
+              "RelativeDocumentMoniker": "StartupMarketApp\\Services\\Concretes\\UserService.cs",
+              "ToolTip": "C:\\Users\\memme\\source\\repos\\StartupMarketApp\\StartupMarketApp\\Services\\Concretes\\UserService.cs",
+              "RelativeToolTip": "StartupMarketApp\\Services\\Concretes\\UserService.cs",
+              "ViewState": "AgIAAEAAAAAAAAAAAAAcwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-24T13:29:43.749Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "BaseModelCreationResponse.cs",
+              "DocumentMoniker": "C:\\Users\\memme\\source\\repos\\StartupMarketApp\\StartupMarketApp\\Models\\Responses\\Create\\BaseModelCreationResponse.cs",
+              "RelativeDocumentMoniker": "StartupMarketApp\\Models\\Responses\\Create\\BaseModelCreationResponse.cs",
+              "ToolTip": "C:\\Users\\memme\\source\\repos\\StartupMarketApp\\StartupMarketApp\\Models\\Responses\\Create\\BaseModelCreationResponse.cs",
+              "RelativeToolTip": "StartupMarketApp\\Models\\Responses\\Create\\BaseModelCreationResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-26T19:23:37.41Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "StartupService.cs",
+              "DocumentMoniker": "C:\\Users\\memme\\source\\repos\\StartupMarketApp\\StartupMarketApp\\Services\\Concretes\\StartupService.cs",
+              "RelativeDocumentMoniker": "StartupMarketApp\\Services\\Concretes\\StartupService.cs",
+              "ToolTip": "C:\\Users\\memme\\source\\repos\\StartupMarketApp\\StartupMarketApp\\Services\\Concretes\\StartupService.cs",
+              "RelativeToolTip": "StartupMarketApp\\Services\\Concretes\\StartupService.cs",
+              "ViewState": "AgIAAKACAAAAAAAAAAAAABMAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-12T03:22:09.499Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "StartupMarketAppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\memme\\source\\repos\\StartupMarketApp\\StartupMarketApp\\Data\\StartupMarketAppDbContext.cs",
+              "RelativeDocumentMoniker": "StartupMarketApp\\Data\\StartupMarketAppDbContext.cs",
+              "ToolTip": "C:\\Users\\memme\\source\\repos\\StartupMarketApp\\StartupMarketApp\\Data\\StartupMarketAppDbContext.cs",
+              "RelativeToolTip": "StartupMarketApp\\Data\\StartupMarketAppDbContext.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-26T19:39:58.392Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "CreateUserResponse.cs",
+              "DocumentMoniker": "C:\\Users\\memme\\source\\repos\\StartupMarketApp\\StartupMarketApp\\Models\\Responses\\Create\\CreateUserResponse.cs",
+              "RelativeDocumentMoniker": "StartupMarketApp\\Models\\Responses\\Create\\CreateUserResponse.cs",
+              "ToolTip": "C:\\Users\\memme\\source\\repos\\StartupMarketApp\\StartupMarketApp\\Models\\Responses\\Create\\CreateUserResponse.cs",
+              "RelativeToolTip": "StartupMarketApp\\Models\\Responses\\Create\\CreateUserResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-26T19:23:38.255Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "StartupController.cs",
+              "DocumentMoniker": "C:\\Users\\memme\\source\\repos\\StartupMarketApp\\StartupMarketApp\\Controllers\\StartupController.cs",
+              "RelativeDocumentMoniker": "StartupMarketApp\\Controllers\\StartupController.cs",
+              "ToolTip": "C:\\Users\\memme\\source\\repos\\StartupMarketApp\\StartupMarketApp\\Controllers\\StartupController.cs",
+              "RelativeToolTip": "StartupMarketApp\\Controllers\\StartupController.cs",
+              "ViewState": "AgIAAFAAAAAAAAAAAAAuwF8AAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-12T03:22:03.119Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\memme\\source\\repos\\StartupMarketApp\\StartupMarketApp\\Data\\Entities\\User.cs",
+              "RelativeDocumentMoniker": "StartupMarketApp\\Data\\Entities\\User.cs",
+              "ToolTip": "C:\\Users\\memme\\source\\repos\\StartupMarketApp\\StartupMarketApp\\Data\\Entities\\User.cs",
+              "RelativeToolTip": "StartupMarketApp\\Data\\Entities\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-17T15:24:54.528Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "CategoryStartupEmployeeCountDto.cs",
+              "DocumentMoniker": "C:\\Users\\memme\\source\\repos\\StartupMarketApp\\StartupMarketApp\\DTOs\\CategoryStartupEmployeeCountDto.cs",
+              "RelativeDocumentMoniker": "StartupMarketApp\\DTOs\\CategoryStartupEmployeeCountDto.cs",
+              "ToolTip": "C:\\Users\\memme\\source\\repos\\StartupMarketApp\\StartupMarketApp\\DTOs\\CategoryStartupEmployeeCountDto.cs",
+              "RelativeToolTip": "StartupMarketApp\\DTOs\\CategoryStartupEmployeeCountDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-26T19:34:29.324Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "CreateStartupRequest.cs",
+              "DocumentMoniker": "C:\\Users\\memme\\source\\repos\\StartupMarketApp\\StartupMarketApp\\Models\\Requests\\Startup\\CreateStartupRequest.cs",
+              "RelativeDocumentMoniker": "StartupMarketApp\\Models\\Requests\\Startup\\CreateStartupRequest.cs",
+              "ToolTip": "C:\\Users\\memme\\source\\repos\\StartupMarketApp\\StartupMarketApp\\Models\\Requests\\Startup\\CreateStartupRequest.cs",
+              "RelativeToolTip": "StartupMarketApp\\Models\\Requests\\Startup\\CreateStartupRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-26T19:34:41.011Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "IRepository.cs",
+              "DocumentMoniker": "C:\\Users\\memme\\source\\repos\\StartupMarketApp\\StartupMarketApp\\Repositories\\Abstractions\\IRepository.cs",
+              "RelativeDocumentMoniker": "StartupMarketApp\\Repositories\\Abstractions\\IRepository.cs",
+              "ToolTip": "C:\\Users\\memme\\source\\repos\\StartupMarketApp\\StartupMarketApp\\Repositories\\Abstractions\\IRepository.cs",
+              "RelativeToolTip": "StartupMarketApp\\Repositories\\Abstractions\\IRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-26T19:38:42.326Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "UpdateStartupRequest.cs",
+              "DocumentMoniker": "C:\\Users\\memme\\source\\repos\\StartupMarketApp\\StartupMarketApp\\Models\\Requests\\Startup\\UpdateStartupRequest.cs",
+              "RelativeDocumentMoniker": "StartupMarketApp\\Models\\Requests\\Startup\\UpdateStartupRequest.cs",
+              "ToolTip": "C:\\Users\\memme\\source\\repos\\StartupMarketApp\\StartupMarketApp\\Models\\Requests\\Startup\\UpdateStartupRequest.cs",
+              "RelativeToolTip": "StartupMarketApp\\Models\\Requests\\Startup\\UpdateStartupRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-26T19:34:41.792Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\memme\\source\\repos\\StartupMarketApp\\StartupMarketApp\\appsettings.json",
+              "RelativeDocumentMoniker": "StartupMarketApp\\appsettings.json",
+              "ToolTip": "C:\\Users\\memme\\source\\repos\\StartupMarketApp\\StartupMarketApp\\appsettings.json",
+              "RelativeToolTip": "StartupMarketApp\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-07-12T02:59:08.926Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "Investor.cs",
+              "DocumentMoniker": "C:\\Users\\memme\\source\\repos\\StartupMarketApp\\StartupMarketApp\\Data\\Entities\\Investor.cs",
+              "RelativeDocumentMoniker": "StartupMarketApp\\Data\\Entities\\Investor.cs",
+              "ToolTip": "C:\\Users\\memme\\source\\repos\\StartupMarketApp\\StartupMarketApp\\Data\\Entities\\Investor.cs",
+              "RelativeToolTip": "StartupMarketApp\\Data\\Entities\\Investor.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-26T19:34:24.328Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "CategoryStartupEmployeeCountRepository.cs",
+              "DocumentMoniker": "C:\\Users\\memme\\source\\repos\\StartupMarketApp\\StartupMarketApp\\Repositories\\Concretes\\CategoryStartupEmployeeCountRepository.cs",
+              "RelativeDocumentMoniker": "StartupMarketApp\\Repositories\\Concretes\\CategoryStartupEmployeeCountRepository.cs",
+              "ToolTip": "C:\\Users\\memme\\source\\repos\\StartupMarketApp\\StartupMarketApp\\Repositories\\Concretes\\CategoryStartupEmployeeCountRepository.cs",
+              "RelativeToolTip": "StartupMarketApp\\Repositories\\Concretes\\CategoryStartupEmployeeCountRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAACHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-28T00:20:19.547Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "Admin.cs",
+              "DocumentMoniker": "C:\\Users\\memme\\source\\repos\\StartupMarketApp\\StartupMarketApp\\Data\\Entities\\Admin.cs",
+              "RelativeDocumentMoniker": "StartupMarketApp\\Data\\Entities\\Admin.cs",
+              "ToolTip": "C:\\Users\\memme\\source\\repos\\StartupMarketApp\\StartupMarketApp\\Data\\Entities\\Admin.cs",
+              "RelativeToolTip": "StartupMarketApp\\Data\\Entities\\Admin.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-26T19:23:20.252Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "IStartupService.cs",
+              "DocumentMoniker": "C:\\Users\\memme\\source\\repos\\StartupMarketApp\\StartupMarketApp\\Services\\Abstractions\\IStartupService.cs",
+              "RelativeDocumentMoniker": "StartupMarketApp\\Services\\Abstractions\\IStartupService.cs",
+              "ToolTip": "C:\\Users\\memme\\source\\repos\\StartupMarketApp\\StartupMarketApp\\Services\\Abstractions\\IStartupService.cs",
+              "RelativeToolTip": "StartupMarketApp\\Services\\Abstractions\\IStartupService.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAuwBsAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-13T05:56:56.009Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Startup.cs",
+              "DocumentMoniker": "C:\\Users\\memme\\source\\repos\\StartupMarketApp\\StartupMarketApp\\Data\\Entities\\Startup.cs",
+              "RelativeDocumentMoniker": "StartupMarketApp\\Data\\Entities\\Startup.cs",
+              "ToolTip": "C:\\Users\\memme\\source\\repos\\StartupMarketApp\\StartupMarketApp\\Data\\Entities\\Startup.cs",
+              "RelativeToolTip": "StartupMarketApp\\Data\\Entities\\Startup.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-12T02:02:43.901Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "AuthService.cs",
+              "DocumentMoniker": "C:\\Users\\memme\\source\\repos\\StartupMarketApp\\StartupMarketApp\\Services\\Concretes\\AuthService.cs",
+              "RelativeDocumentMoniker": "StartupMarketApp\\Services\\Concretes\\AuthService.cs",
+              "ToolTip": "C:\\Users\\memme\\source\\repos\\StartupMarketApp\\StartupMarketApp\\Services\\Concretes\\AuthService.cs",
+              "RelativeToolTip": "StartupMarketApp\\Services\\Concretes\\AuthService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-17T14:59:15.551Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "CategoryStartupPhaseDto.cs",
+              "DocumentMoniker": "C:\\Users\\memme\\source\\repos\\StartupMarketApp\\StartupMarketApp\\DTOs\\CategoryStartupPhaseDto.cs",
+              "RelativeDocumentMoniker": "StartupMarketApp\\DTOs\\CategoryStartupPhaseDto.cs",
+              "ToolTip": "C:\\Users\\memme\\source\\repos\\StartupMarketApp\\StartupMarketApp\\DTOs\\CategoryStartupPhaseDto.cs",
+              "RelativeToolTip": "StartupMarketApp\\DTOs\\CategoryStartupPhaseDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-28T00:20:04.433Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "IAuthService.cs",
+              "DocumentMoniker": "C:\\Users\\memme\\source\\repos\\StartupMarketApp\\StartupMarketApp\\Services\\Abstractions\\IAuthService.cs",
+              "RelativeDocumentMoniker": "StartupMarketApp\\Services\\Abstractions\\IAuthService.cs",
+              "ToolTip": "C:\\Users\\memme\\source\\repos\\StartupMarketApp\\StartupMarketApp\\Services\\Abstractions\\IAuthService.cs",
+              "RelativeToolTip": "StartupMarketApp\\Services\\Abstractions\\IAuthService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-17T14:59:17.782Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "CreateUserRequest.cs",
+              "DocumentMoniker": "C:\\Users\\memme\\source\\repos\\StartupMarketApp\\StartupMarketApp\\Models\\Requests\\User\\CreateUserRequest.cs",
+              "RelativeDocumentMoniker": "StartupMarketApp\\Models\\Requests\\User\\CreateUserRequest.cs",
+              "ToolTip": "C:\\Users\\memme\\source\\repos\\StartupMarketApp\\StartupMarketApp\\Models\\Requests\\User\\CreateUserRequest.cs",
+              "RelativeToolTip": "StartupMarketApp\\Models\\Requests\\User\\CreateUserRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-03T16:45:35.409Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "Entrepreneur.cs",
+              "DocumentMoniker": "C:\\Users\\memme\\source\\repos\\StartupMarketApp\\StartupMarketApp\\Data\\Entities\\Entrepreneur.cs",
+              "RelativeDocumentMoniker": "StartupMarketApp\\Data\\Entities\\Entrepreneur.cs",
+              "ToolTip": "C:\\Users\\memme\\source\\repos\\StartupMarketApp\\StartupMarketApp\\Data\\Entities\\Entrepreneur.cs",
+              "RelativeToolTip": "StartupMarketApp\\Data\\Entities\\Entrepreneur.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-17T15:24:56.568Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "IPortfolioService.cs",
+              "DocumentMoniker": "C:\\Users\\memme\\source\\repos\\StartupMarketApp\\StartupMarketApp\\Services\\Abstractions\\IPortfolioService.cs",
+              "RelativeDocumentMoniker": "StartupMarketApp\\Services\\Abstractions\\IPortfolioService.cs",
+              "ToolTip": "C:\\Users\\memme\\source\\repos\\StartupMarketApp\\StartupMarketApp\\Services\\Abstractions\\IPortfolioService.cs",
+              "RelativeToolTip": "StartupMarketApp\\Services\\Abstractions\\IPortfolioService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-12T02:43:02.357Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "ProfileController.cs",
+              "DocumentMoniker": "C:\\Users\\memme\\source\\repos\\StartupMarketApp\\StartupMarketApp\\Controllers\\ProfileController.cs",
+              "RelativeDocumentMoniker": "StartupMarketApp\\Controllers\\ProfileController.cs",
+              "ToolTip": "C:\\Users\\memme\\source\\repos\\StartupMarketApp\\StartupMarketApp\\Controllers\\ProfileController.cs",
+              "RelativeToolTip": "StartupMarketApp\\Controllers\\ProfileController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-12T02:42:57.966Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "GetStartupResponse.cs",
+              "DocumentMoniker": "C:\\Users\\memme\\source\\repos\\StartupMarketApp\\StartupMarketApp\\Models\\Responses\\Get\\GetStartupResponse.cs",
+              "RelativeDocumentMoniker": "StartupMarketApp\\Models\\Responses\\Get\\GetStartupResponse.cs",
+              "ToolTip": "C:\\Users\\memme\\source\\repos\\StartupMarketApp\\StartupMarketApp\\Models\\Responses\\Get\\GetStartupResponse.cs",
+              "RelativeToolTip": "StartupMarketApp\\Models\\Responses\\Get\\GetStartupResponse.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAYwCQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-12T02:28:32.752Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "RefreshTokenRequest.cs",
+              "DocumentMoniker": "C:\\Users\\memme\\source\\repos\\StartupMarketApp\\StartupMarketApp\\Models\\Requests\\Token\\RefreshTokenRequest.cs",
+              "RelativeDocumentMoniker": "StartupMarketApp\\Models\\Requests\\Token\\RefreshTokenRequest.cs",
+              "ToolTip": "C:\\Users\\memme\\source\\repos\\StartupMarketApp\\StartupMarketApp\\Models\\Requests\\Token\\RefreshTokenRequest.cs",
+              "RelativeToolTip": "StartupMarketApp\\Models\\Requests\\Token\\RefreshTokenRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-03T15:30:49.208Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "Patient.cs",
+              "DocumentMoniker": "C:\\Users\\memme\\OneDrive\\Masa\u00FCst\u00FC\\KlinikaBackend__3\\VuqarDoctorBackend\\Models\\Entities\\Patient.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\OneDrive\\Masa\u00FCst\u00FC\\KlinikaBackend__3\\VuqarDoctorBackend\\Models\\Entities\\Patient.cs",
+              "ToolTip": "C:\\Users\\memme\\OneDrive\\Masa\u00FCst\u00FC\\KlinikaBackend__3\\VuqarDoctorBackend\\Models\\Entities\\Patient.cs",
+              "RelativeToolTip": "..\\..\\..\\OneDrive\\Masa\u00FCst\u00FC\\KlinikaBackend__3\\VuqarDoctorBackend\\Models\\Entities\\Patient.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-15T08:31:19.873Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "GetCategoryStartupSectorResponse.cs",
+              "DocumentMoniker": "C:\\Users\\memme\\source\\repos\\StartupMarketApp\\StartupMarketApp\\Models\\Responses\\Get\\GetCategoryStartupSectorResponse.cs",
+              "RelativeDocumentMoniker": "StartupMarketApp\\Models\\Responses\\Get\\GetCategoryStartupSectorResponse.cs",
+              "ToolTip": "C:\\Users\\memme\\source\\repos\\StartupMarketApp\\StartupMarketApp\\Models\\Responses\\Get\\GetCategoryStartupSectorResponse.cs",
+              "RelativeToolTip": "StartupMarketApp\\Models\\Responses\\Get\\GetCategoryStartupSectorResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-12T02:28:30.049Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\Users\\memme\\source\\repos\\StartupMarketApp\\StartupMarketApp\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "StartupMarketApp\\Controllers\\AuthController.cs",
+              "ToolTip": "C:\\Users\\memme\\source\\repos\\StartupMarketApp\\StartupMarketApp\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "StartupMarketApp\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAABAAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-03T14:58:46.834Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "PortfolioService.cs",
+              "DocumentMoniker": "C:\\Users\\memme\\source\\repos\\StartupMarketApp\\StartupMarketApp\\Services\\Concretes\\PortfolioService.cs",
+              "RelativeDocumentMoniker": "StartupMarketApp\\Services\\Concretes\\PortfolioService.cs",
+              "ToolTip": "C:\\Users\\memme\\source\\repos\\StartupMarketApp\\StartupMarketApp\\Services\\Concretes\\PortfolioService.cs",
+              "RelativeToolTip": "StartupMarketApp\\Services\\Concretes\\PortfolioService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-12T01:54:09.626Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "PortfolioController.cs",
+              "DocumentMoniker": "C:\\Users\\memme\\source\\repos\\StartupMarketApp\\StartupMarketApp\\Controllers\\PortfolioController.cs",
+              "RelativeDocumentMoniker": "StartupMarketApp\\Controllers\\PortfolioController.cs",
+              "ToolTip": "C:\\Users\\memme\\source\\repos\\StartupMarketApp\\StartupMarketApp\\Controllers\\PortfolioController.cs",
+              "RelativeToolTip": "StartupMarketApp\\Controllers\\PortfolioController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADEAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-09T09:19:51.422Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "RadarController.cs",
+              "DocumentMoniker": "C:\\Users\\memme\\source\\repos\\StartupMarketApp\\StartupMarketApp\\Controllers\\RadarController.cs",
+              "RelativeDocumentMoniker": "StartupMarketApp\\Controllers\\RadarController.cs",
+              "ToolTip": "C:\\Users\\memme\\source\\repos\\StartupMarketApp\\StartupMarketApp\\Controllers\\RadarController.cs",
+              "RelativeToolTip": "StartupMarketApp\\Controllers\\RadarController.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABcAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-12T01:53:29.248Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "CompanyController.cs",
+              "DocumentMoniker": "C:\\Users\\memme\\source\\repos\\StartupMarketApp\\StartupMarketApp\\Controllers\\CompanyController.cs",
+              "RelativeDocumentMoniker": "StartupMarketApp\\Controllers\\CompanyController.cs",
+              "ToolTip": "C:\\Users\\memme\\source\\repos\\StartupMarketApp\\StartupMarketApp\\Controllers\\CompanyController.cs",
+              "RelativeToolTip": "StartupMarketApp\\Controllers\\CompanyController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-09T09:19:47.782Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "CategoryStartupEmployeeCountController.cs",
+              "DocumentMoniker": "C:\\Users\\memme\\source\\repos\\StartupMarketApp\\StartupMarketApp\\Controllers\\CategoryStartupEmployeeCountController.cs",
+              "RelativeDocumentMoniker": "StartupMarketApp\\Controllers\\CategoryStartupEmployeeCountController.cs",
+              "ToolTip": "C:\\Users\\memme\\source\\repos\\StartupMarketApp\\StartupMarketApp\\Controllers\\CategoryStartupEmployeeCountController.cs",
+              "RelativeToolTip": "StartupMarketApp\\Controllers\\CategoryStartupEmployeeCountController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-09T09:19:45.743Z"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0ad07096-bba9-4900-a651-0598d26f6d24}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
